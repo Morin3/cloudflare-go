@@ -1,6 +1,6 @@
 module github.com/cloudflare/cloudflare-go
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/goccy/go-json v0.10.3
@@ -25,6 +25,6 @@ require (
 	github.com/rogpeppe/go-internal v1.8.1 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
